@@ -1,4 +1,3 @@
-vtugvuyvugvgjv
+# Test Repo
 
-hhvovhv
-upb
+This is a README file for my test repo
